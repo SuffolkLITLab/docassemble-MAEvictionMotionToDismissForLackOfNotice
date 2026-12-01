@@ -90,19 +90,20 @@ attachment:
   name: Eviction motion to dismiss
   filename: eviction-motion-lack-of-notice
   variable name: filled_form
+  tagged pdf: True
   docx template file: eviction_motion_lack_of_notice.docx
 ---
 id: download
 event: form_download
 question: Download your motion
 subquestion: |-
-  [Download the PDF](${ filled_form.pdf.url_for() }).
+  [Download the PDF](${ filled_form.pdf.url_for() }) or [open the Word file](${ filled_form.docx.url_for() }).
 
   1. Check the motion, sign it, and make two copies.
   2. File the motion with the court. At the same time, give a copy to the landlord’s lawyer. If the landlord has no lawyer, give it to the landlord. You can deliver the copy by hand or send it by first-class mail.
   3. Fill in and sign the proof of service to show when and how you sent the copy. Give the court the completed proof. Keep your copy and bring it to court.
   4. File your answer and keep your court dates.
 
-  Check the deadline on your court papers. [See the filing and service steps in Booklet 7](https://www.masslegalhelp.org/sites/default/files/2025-04/Booklet%207%20to%20Dismiss%202025.pdf).
+  Try to file by your answer date. This is usually three business days before your first court event. Follow any date the court sets. If time is short, file as soon as you can. [See the filing and service steps in Booklet 7](https://www.masslegalhelp.org/sites/default/files/2025-04/Booklet%207%20to%20Dismiss%202025.pdf).
 
   You can use the Back button to change an answer.
