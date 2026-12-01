@@ -5,6 +5,7 @@ include:
 comment: |
   The metadata section controls the tab title and saved interview title. You can delete this section if you include this YAML file in another YAML file.
 metadata:
+  unlisted: true
   title: |
     No notice received
   short title: |

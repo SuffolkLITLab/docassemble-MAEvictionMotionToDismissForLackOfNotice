@@ -1,0 +1,105 @@
+---
+metadata:
+  title: Ask to dismiss a Massachusetts eviction case because you never got a notice to quit
+  description: Ask a judge to dismiss your eviction case. You say you never got the notice that was
+    needed to end your tenancy.
+  short title: Eviction motion to dismiss
+  can_I_use_this_form: Use this if you are a tenant in Massachusetts and never got the required notice
+    to quit.
+  before_you_start: Find your summons and complaint. Have the court name, case number, and names of
+    all parties.
+  when_you_are_finished: Check the motion and sign it. Give a copy to the landlord or their lawyer.
+    File it with the court. Keep your court dates.
+  form_titles:
+  - Tenant’s motion to dismiss
+  LIST_topics:
+  - HO-02-04-01-00
+  tags:
+  - HO-02-04-01-00
+  authors:
+  - tracybindel
+  jurisdiction: NAM-US-US+MA
+  languages:
+  - en
+  help_page_url: https://www.masslegalhelp.org/housing-apartments-shelter/eviction/stopping-eviction-trial
+  help_page_title: How to ask the court to dismiss an eviction
+  maturity: testing
+  integrated_efiling: false
+  integrated_email_filing: false
+---
+reset:
+- filled_form
+---
+mandatory: true
+code: |-
+  if not eligible_for_form:
+    form_exit
+  court_name
+  signer_name
+  review_complete
+  form_download
+---
+id: check eligibility
+question: Is this form right for you?
+subquestion: You are a tenant in a Massachusetts eviction case. Your tenancy required a notice to quit,
+  and you never got one. A notice to quit tells you when your landlord says your tenancy ends. Some
+  cases do not need one. If you are unsure, ask a lawyer first.
+fields:
+- Do all these facts fit your case?: eligible_for_form
+  datatype: yesnoradio
+---
+id: different form
+event: form_exit
+question: Look at your other options
+subquestion: This form does not fit your answers. [Read more about your options](https://www.masslegalhelp.org/housing-apartments-shelter/eviction/stopping-eviction-trial).
+buttons:
+- Exit: exit
+---
+id: case caption
+question: What is on your court papers?
+subquestion: Copy the names in the order they appear on your summons and complaint.
+fields:
+- Court name and division: court_name
+- Case number (docket number): docket_number
+- All landlords listed as plaintiffs: landlord_names
+- All tenants listed as defendants: tenant_names
+---
+id: contact
+question: How can the court reach you?
+subquestion: Use contact details you can share with the other side.
+fields:
+- Your full name: signer_name
+- Mailing address, including city, state and ZIP code: mailing_address
+- Phone number: signer_phone
+  required: false
+- Email address: signer_email
+  datatype: email
+  required: false
+---
+id: check answers
+question: Check your answers
+subquestion: You can change an answer before you download your form.
+review:
+- Edit: court_name
+  button: Case · ${ docket_number } · ${ landlord_names } v. ${ tenant_names }
+- Edit: signer_name
+  button: Person filing · ${ signer_name } · ${ mailing_address }
+continue button field: review_complete
+---
+attachment:
+  name: Eviction motion to dismiss
+  filename: eviction_no_notice
+  variable name: filled_form
+  docx template file: eviction_no_notice.docx
+---
+id: download
+event: form_download
+question: Download your motion
+subquestion: |-
+  [Download the PDF](${ filled_form.pdf.url_for() }).
+
+  Check the motion and sign it. Give a copy to the landlord or their lawyer. File it with the court. Keep your court dates. Fill in the proof of service after you send the copy. This motion does not replace your answer to the eviction case.
+
+  Check the deadline on your court papers. [See the filing and service steps in Booklet 7](https://www.masslegalhelp.org/sites/default/files/2025-04/Booklet%207%20to%20Dismiss%202025.pdf).
+
+  You can use the Back button to change an answer.
