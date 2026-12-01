@@ -43,7 +43,7 @@ id: check eligibility
 question: Is this form right for you?
 subquestion: You are a tenant in a Massachusetts eviction case. Your tenancy required a notice to quit,
   and you never got one. A notice to quit tells you when your landlord says your tenancy ends. Some
-  cases do not need one. If you are unsure, ask a lawyer first.
+  cases do not need one. For example, a written lease may have ended on its own. Check your lease and the reason for the eviction. If you are unsure, ask a housing lawyer before you use this form.
 fields:
 - Do all these facts fit your case?: eligible_for_form
   datatype: yesnoradio
@@ -98,7 +98,10 @@ question: Download your motion
 subquestion: |-
   [Download the PDF](${ filled_form.pdf.url_for() }).
 
-  Check the motion and sign it. Give a copy to the landlord or their lawyer. File it with the court. Keep your court dates. Fill in the proof of service after you send the copy. This motion does not replace your answer to the eviction case.
+  1. Check the motion, sign it, and make two copies.
+  2. File the motion with the court. At the same time, give a copy to the landlord’s lawyer. If the landlord has no lawyer, give it to the landlord. You can deliver the copy by hand or send it by first-class mail.
+  3. Fill in and sign the proof of service to show when and how you sent the copy. Give the court the completed proof. Keep your copy and bring it to court.
+  4. File your answer and keep your court dates.
 
   Check the deadline on your court papers. [See the filing and service steps in Booklet 7](https://www.masslegalhelp.org/sites/default/files/2025-04/Booklet%207%20to%20Dismiss%202025.pdf).
 
