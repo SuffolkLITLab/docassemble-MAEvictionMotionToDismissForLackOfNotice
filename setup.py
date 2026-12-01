@@ -42,7 +42,7 @@ def find_package_data(where='.', package='', exclude=standard_exclude, exclude_d
                 out.setdefault(package, []).append(prefix+name)
     return out
 
-setup(name='docassemble.Nonoticereceived2',
+setup(name='docassemble.MAEvictionMotionToDismissForLackOfNotice',
       version='1.0',
       description='Ask a judge to dismiss your eviction case. You say you never got the notice that was needed to end your tenancy.',
       long_description=open('README.md', encoding='utf-8').read(),
@@ -50,10 +50,10 @@ setup(name='docassemble.Nonoticereceived2',
       author='',
       author_email='tbindel@su.suffolk.edu',
       license='The MIT License',
-      url='https://github.com/SuffolkLITLab/docassemble-Nonoticereceived2',
+      url='https://github.com/SuffolkLITLab/docassemble-MAEvictionMotionToDismissForLackOfNotice',
       packages=find_namespace_packages(),
       install_requires=['docassemble.AssemblyLine', 'docassemble.MassAccess'],
       zip_safe=False,
-      package_data=find_package_data(where='docassemble/Nonoticereceived2/', package='docassemble.Nonoticereceived2'),
+      package_data=find_package_data(where='docassemble/MAEvictionMotionToDismissForLackOfNotice/', package='docassemble.MAEvictionMotionToDismissForLackOfNotice'),
      )
 

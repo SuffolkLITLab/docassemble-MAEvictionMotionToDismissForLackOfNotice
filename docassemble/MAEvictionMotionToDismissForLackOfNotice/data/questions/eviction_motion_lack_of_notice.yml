@@ -88,9 +88,9 @@ continue button field: review_complete
 ---
 attachment:
   name: Eviction motion to dismiss
-  filename: eviction_no_notice
+  filename: eviction-motion-lack-of-notice
   variable name: filled_form
-  docx template file: eviction_no_notice.docx
+  docx template file: eviction_motion_lack_of_notice.docx
 ---
 id: download
 event: form_download
